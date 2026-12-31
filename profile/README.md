@@ -3,17 +3,17 @@
 
 PTV Labs is the open source initiative of Progresif TV. We build small tools for developers, broadcast teams and pesantren communities in Indonesia.
 
-## First project
+## Available projects
 
-[Maulid API](https://github.com/ptv-labs/maulid-api) generates static JSON and serves it over HTTP. The prototype has an empty catalog while we look for a verifiable edition of Maulid Diba’ with clear redistribution rights.
+- [Maulid API](https://github.com/ptv-labs/maulid-api) provides five books as JSON, an HTTP API, offline readers and a TypeScript SDK. [Download v2.0.0](https://github.com/ptv-labs/maulid-api/releases/tag/v2.0.0).
+- [Pegon](https://github.com/ptv-labs/pegon) transliterates Indonesian and Javanese between Latin and Pegon scripts. [Try the prerelease](https://github.com/ptv-labs/pegon/releases/tag/v0.1.0-rc.4) and share feedback on spelling conventions.
 
-Have a source to suggest? [Read the contribution guide](https://github.com/ptv-labs/maulid-api/blob/main/CONTRIBUTING.md) and share a bibliographic reference and public licensing evidence. Please keep uncleared texts out of issues and pull requests.
+[Project roadmap and development standards](https://github.com/ptv-labs/.github/blob/main/ROADMAP.md)
 
 ## Planned projects
 
 | Project | Goal |
 | --- | --- |
-| Pegon | Transliterate Indonesian and Javanese between Latin and Pegon scripts |
 | Gelar | Separate Indonesian names from academic, professional and religious titles |
 | Safe Frame | Generate safe area guides for broadcast and social video |
 | Hijri | Convert and format Hijri dates with a documented calendar method |
@@ -21,4 +21,4 @@ Have a source to suggest? [Read the contribution guide](https://github.com/ptv-l
 
 ## Bahasa Indonesia
 
-PTV Labs adalah inisiatif sumber terbuka Progresif TV. Untuk proyek pertama kami, usulan sumber Maulid Diba’ bisa disampaikan melalui [Issues](https://github.com/ptv-labs/maulid-api/issues). Sertakan penerbit, tahun, edisi, dan bukti izin distribusi.
+PTV Labs adalah inisiatif sumber terbuka Progresif TV. Maulid API menyediakan lima kitab yang bisa dibaca secara luring. Pegon bisa dicoba untuk alih aksara bahasa Indonesia dan Jawa. Sampaikan koreksi melalui menu Issues di repositori masing-masing.
