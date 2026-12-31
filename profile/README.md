@@ -6,7 +6,7 @@ PTV Labs is the open source initiative of Progresif TV. We build small tools for
 ## Available projects
 
 - [Maulid API](https://github.com/ptv-labs/maulid-api) provides five books as JSON, an HTTP API, offline readers and a TypeScript SDK. [Download v2.0.0](https://github.com/ptv-labs/maulid-api/releases/tag/v2.0.0).
-- [Pegon](https://github.com/ptv-labs/pegon) transliterates Indonesian and Javanese between Latin and Pegon scripts. [Try the prerelease](https://github.com/ptv-labs/pegon/releases/tag/v0.1.0-rc.4) and share feedback on spelling conventions.
+- [Pegon](https://github.com/ptv-labs/pegon) transliterates Indonesian and Javanese between Latin and Pegon scripts. [Try v0.1.0](https://github.com/ptv-labs/pegon/releases/tag/v0.1.0) and share feedback on spelling conventions.
 
 [Project roadmap and development standards](https://github.com/ptv-labs/.github/blob/main/ROADMAP.md)
 
